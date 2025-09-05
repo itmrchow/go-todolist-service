@@ -51,3 +51,9 @@ func (c *ConfigImpl) GetLogConfig() *LogConfig {
 		Level: viper.GetString("LOG_LEVEL"),
 	}
 }
+
+func (c *ConfigImpl) GetJiraConfig() *JiraConfig {
+	return &JiraConfig{
+		ReviewStatus: viper.GetString("JIRA_REVIEW_STATUS"),
+	}
+}

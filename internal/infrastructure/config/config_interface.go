@@ -6,6 +6,7 @@ type Config interface {
 	GetDatabaseConfig() *DatabaseConfig
 	GetAPIServerConfig() *APIServerConfig
 	GetLogConfig() *LogConfig
+	GetJiraConfig() *JiraConfig
 }
 
 // DatabaseConfig 資料庫設定值
@@ -26,4 +27,9 @@ type APIServerConfig struct {
 // LogConfig 日誌設定值
 type LogConfig struct {
 	Level string // 日誌級別
+}
+
+// JiraConfig Jira 設定值
+type JiraConfig struct {
+	ReviewStatus string // Jira 審查狀態
 }
